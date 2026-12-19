@@ -33,7 +33,14 @@ export const education: Event[] = [
   {year:2026,title:"Second-year BCA student",detail:"Exploring programming, DSA, computer science fundamentals, Git, GitHub and software development."},
   {year:2028,title:"Expected BCA graduation",detail:person.duration}
 ]
+export const experience: Event[] = []
 
+type Credential = {
+  name: string, issuer: string, date: string,
+  id?: string, image?: string, url?: string
+}
+export const certifications: Credential[] = []
+export const achievements: Credential[] = []
 
 export type Project = {
   title:string, status?:"In Development"|"Planned"|"Completed", description:string,
