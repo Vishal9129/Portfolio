@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 580">
+<defs>
+<radialGradient id="a"><stop stop-color="#324fff" stop-opacity=".56"/><stop offset="1" stop-color="#233bed" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim"><stop stop-color="#598eff"/><stop offset=".23" stop-color="#122b78"/><stop offset=".46" stop-color="#3465ff"/><stop offset=".5" stop-color="#bceaff"/><stop offset=".55" stop-color="#2541ee"/><stop offset=".91" stop-color="#342390"/><stop offset="1" stop-color="#a083ff"/></linearGradient>
+<linearGradient id="face" x2="1" y2=".65"><stop stop-color="#487bff"/><stop offset=".35" stop-color="#183eaf"/><stop offset=".72" stop-color="#101e64"/><stop offset="1" stop-color="#5333c9"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#72dfff"/><stop offset=".48" stop-color="#d8efff"/><stop offset="1" stop-color="#987aff"/></linearGradient>
+<pattern id="grid" width="80" height="44" patternUnits="userSpaceOnUse"><path d="M0 22 40 0 80 22 40 44Z" stroke="#709aff" stroke-opacity=".22" stroke-width=".7" fill="none"/><circle cx="40" r="1.4" fill="#809fff"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+<path id="tile" d="M126 207Q105 195 126 183L285 95Q310 81 335 95L494 183Q515 195 494 207L335 295Q310 309 285 295Z"/>
+<g id="plate">
+<path d="M115.5 195v17q0 6 11 12L285 312Q310 326 335 312L494 224Q504.5 218 504.5 212V195" fill="url(#rim)" stroke="#728bff"/>
+<use href="#tile" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+<use href="#tile" fill="url(#grid)" opacity=".8"/>
+<path d="M122 210 285 300Q310 314 335 300L498 210" stroke="#c6eaff" opacity=".6" fill="none"/>
+</g>
+<g id="lower"><use href="#plate"/><use href="#tile" fill="#060e38" opacity=".65"/><use href="#tile" transform="translate(62 39) scale(.8)" stroke="#438aff" stroke-width="5" fill="#285aff" filter="url(#blur)"/><use href="#tile" transform="translate(62 39) scale(.8)" stroke="#93dbff" stroke-width="2" fill="none"/></g>
+</defs>
+<ellipse cx="310" cy="300" rx="310" ry="280" fill="url(#a)"/>
+<g stroke="#5489ff" fill="none" opacity=".65"><path d="M25 315l94-52M595 315l-94-52M45 414l123-68M575 414l-123-68M73 153l150 84M547 153l-150 84M162 481l147-81 147 81"/><path stroke-dasharray="3 6" d="M310 28v519M115 124v293M505 124v293M26 256l520 286M594 256 74 542"/></g>
+<g fill="#84beff"><circle cx="25" cy="315" r="3"/><circle cx="595" cy="315" r="3"/><circle cx="45" cy="414" r="3"/><circle cx="575" cy="414" r="3"/><circle cx="73" cy="153" r="3"/><circle cx="547" cy="153" r="3"/><circle cx="162" cy="481" r="3"/><circle cx="456" cy="481" r="3"/><circle cx="310" cy="42" r="3"/><circle cx="505" cy="135" r="3"/><circle cx="115" cy="389" r="3"/><circle cx="310" cy="540" r="3"/></g>
+<use href="#lower" y="166"/><use href="#lower" y="84"/><use href="#plate"/>
+<g transform="matrix(1 .55 -1 .55 310 195)" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M-34-26-60 0-34 26M34-26 60 0 34 26M13-45-13 45"/></g></svg>
